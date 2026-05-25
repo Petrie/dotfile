@@ -6,13 +6,13 @@
 	lg = log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --
 	pr = pull --rebase
 [user]
-    name = liupengfei
-    email = liupengfei@inke.cn
+	name = liupengfei
+	email = liupengfei@lanjingren.com
 [core]
     excludesfile = ~/.gitignore
     editor = /opt/homebrew/bin/nvim
 #    pager = delta
-    hooksPath = /Users/liupengfei/.git/hooks
+#    hooksPath = /Users/liupengfei/.git/hooks
 
 [interactive]
     diffFilter = delta --color-only
@@ -36,3 +36,9 @@
 	ff = only
 [include]
     path = ~/.gitconfig_private
+[includeIf "gitdir:/Users/liupengfei/xufei/Aggregation_service/"]
+    path = ~/.gitconfig_xf_gitlab
+[url "ssh://git@gitlab.meipian.cn"]
+	insteadOf = https://gitlab.meipian.cn
+[url "ssh://git@gitlab.epian1.com"]
+	insteadOf = https://gitlab.epian1.com
