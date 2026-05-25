@@ -111,7 +111,6 @@ export VISUAL=/opt/homebrew/bin/nvim
 export EDITOR=/opt/homebrew/bin/nvim
 path_prepend "/opt/homebrew/opt/mysql-client/bin"
 
-export PAGEPOP_NO_PROXY="127.0.0.1,localhost,host.docker.internal,kubernetes.docker.internal,10.0.0.8,10.0.48.6,10.0.48.12,10.0.96.2,10.0.96.3,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,.jianpian.cn,.meipian.me,.ep.test,mcp.stripe.com,gitlab.epian1.com"
 export NO_PROXY="$PAGEPOP_NO_PROXY"
 export no_proxy="$PAGEPOP_NO_PROXY"
 
@@ -187,9 +186,6 @@ alias kns=kubens
 #source <(kubectl completion zsh)
 
 
-export GONOPROXY="gitlab.meipian.cn,gitlab.epian1.com"
-export GONOSUMDB="gitlab.meipian.cn,gitlab.epian1.com"
-export GOPRIVATE="gitlab.meipian.cn,gitlab.epian1.com"
 export GOPROXY="https://goproxy.cn,direct"
 
 export GIT_TERMINAL_PROMPT=1
@@ -255,13 +251,6 @@ function claude() {
 
 alias ssh-jumptest='ssh-jump-auto tx-test-web01'
 alias ssh-jumppre='ssh-jump-auto tx-online-crond02'
-
-# PagePop test defaults used by local skills.
-export PAGEPOP_TEST_CHAT_UID=465561616
-export PAGEPOP_PAYMENT_MOCK_UID=465561714
-export PAGEPOP_REGISTER_TEST_BASE_PHONE=18311111111
-export PAGEPOP_BROWSER_LOGIN_PHONE=18310588136
-export PAGEPOP_TEST_VERIFICATION_CODE=123456
 
 tmux_cd_session() {
   local target_dir="$1"
